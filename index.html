@@ -1,0 +1,250 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth dark">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bizlink — Technology Built for Real-World Problems</title>
+    
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script>
+        tailwind.config = {
+            darkMode: 'class',
+            theme: {
+                extend: {
+                    colors: {
+                        carbon: '#0A0A0C',
+                        surface: '#141418',
+                        steel: '#26262E',
+                        bone: '#F3F3F0',
+                        brass: '#D4A373',
+                    },
+                    fontFamily: {
+                        serif: ['Instrument Serif', 'serif'],
+                        sans: ['Space Grotesk', 'sans-serif'],
+                    }
+                }
+            }
+        }
+    </script>
+    
+    <!-- Google Fonts: Instrument Serif & Space Grotesk -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-carbon text-bone font-sans selection:bg-steel selection:text-white antialiased min-h-screen flex flex-col justify-between">
+
+    <!-- TELEMETRY HEADER -->
+    <div class="border-b border-steel bg-carbon text-[11px] font-mono tracking-widest text-zinc-500 py-2 px-6 hidden sm:flex justify-between items-center">
+        <div class="flex items-center gap-4">
+            <span class="flex items-center gap-1.5"><span class="w-1.5 h-1.5 rounded-full bg-emerald-500 animate-pulse"></span>SYS_ONLINE</span>
+            <span>// ARCHITECTURE: V1.0</span>
+        </div>
+        <div>BIZLINK TECHNOLOGY GROUP</div>
+    </div>
+
+    <!-- NAVIGATION -->
+    <header class="sticky top-0 z-50 bg-carbon/90 backdrop-blur-md border-b border-steel">
+        <div class="max-w-7xl mx-auto px-6 h-20 flex items-center justify-between">
+            <a href="#" class="font-sans font-bold text-xl tracking-tighter text-bone flex items-center gap-1">
+                bizlink<span class="text-brass">.</span>
+            </a>
+            
+            <nav class="hidden md:flex items-center gap-8 text-xs uppercase tracking-widest text-zinc-400 font-medium">
+                <a href="#services" class="hover:text-bone transition-colors">Capabilities</a>
+                <a href="#projects" class="hover:text-bone transition-colors">Works</a>
+                <a href="#about" class="hover:text-bone transition-colors">Architecture</a>
+                <a href="#contact" class="hover:text-bone transition-colors">Inquire</a>
+            </nav>
+
+            <div>
+                <a href="#contact" class="inline-flex items-center justify-center px-5 py-2.5 text-xs font-semibold uppercase tracking-wider text-carbon bg-bone rounded-sm hover:bg-zinc-200 transition-all">
+                    Initiate Project
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <main class="flex-grow">
+        <section class="max-w-7xl mx-auto px-6 py-24 md:py-36 border-b border-steel">
+            <div class="max-w-4xl">
+                <div class="inline-flex items-center gap-2 px-3 py-1 rounded-sm bg-surface border border-steel text-xs font-mono text-brass mb-8">
+                    [ 01 // CORE DIRECTIVE ]
+                </div>
+
+                <h1 class="font-serif text-6xl sm:text-8xl md:text-9xl tracking-tight text-bone font-normal leading-[0.92] mb-10">
+                    Technology built for <span class="italic text-zinc-400">real-world</span> problems.
+                </h1>
+
+                <p class="text-base md:text-lg text-zinc-400 max-w-2xl font-light leading-relaxed mb-12">
+                    AI applications, advanced web infrastructure, and high-performance digital systems engineered to simplify operations, scale advertising, and accelerate business growth.
+                </p>
+
+                <div class="flex flex-col sm:flex-row items-stretch sm:items-center gap-4">
+                    <a href="#contact" class="px-8 py-4 text-xs font-semibold uppercase tracking-widest text-carbon bg-bone rounded-sm hover:bg-zinc-200 transition-all text-center">
+                        Start Your Project →
+                    </a>
+                    <a href="#services" class="px-8 py-4 text-xs font-semibold uppercase tracking-widest text-bone bg-surface border border-steel rounded-sm hover:border-zinc-500 transition-all text-center">
+                        Explore Capabilities
+                    </a>
+                </div>
+            </div>
+        </section>
+
+        <!-- SERVICES SECTION -->
+        <section id="services" class="border-b border-steel py-28 bg-surface/30">
+            <div class="max-w-7xl mx-auto px-6">
+                <div class="flex flex-col md:flex-row md:items-end justify-between mb-20">
+                    <div>
+                        <span class="text-xs font-mono uppercase tracking-widest text-brass block mb-3">[ 02 // CAPABILITIES ]</span>
+                        <h2 class="font-serif text-4xl md:text-6xl text-bone tracking-tight">Engineered Solutions</h2>
+                    </div>
+                    <p class="text-zinc-400 text-xs font-mono max-w-sm mt-4 md:mt-0 uppercase tracking-wider">
+                        Modular digital architecture designed for high-availability commercial deployment.
+                    </p>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-px bg-steel border border-steel">
+                    <!-- Service 1 -->
+                    <div class="p-8 bg-carbon flex flex-col justify-between group">
+                        <div>
+                            <div class="font-mono text-xs text-zinc-600 mb-8">01 / AI</div>
+                            <h3 class="font-sans font-bold text-lg text-bone mb-3">AI-Powered Apps</h3>
+                            <p class="text-zinc-400 text-sm font-light leading-relaxed">Intelligent software solutions built for business automation and public scale.</p>
+                        </div>
+                        <div class="mt-12 pt-4 border-t border-steel/50 flex items-center justify-between text-xs font-mono text-emerald-400">
+                            <span>ACTIVE</span>
+                            <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </div>
+
+                    <!-- Service 2 -->
+                    <div class="p-8 bg-carbon flex flex-col justify-between group">
+                        <div>
+                            <div class="font-mono text-xs text-zinc-600 mb-8">02 / WEB</div>
+                            <h3 class="font-sans font-bold text-lg text-bone mb-3">Website Development</h3>
+                            <p class="text-zinc-400 text-sm font-light leading-relaxed">From professional brand headquarters to advanced database-backed platforms.</p>
+                        </div>
+                        <div class="mt-12 pt-4 border-t border-steel/50 flex items-center justify-between text-xs font-mono text-emerald-400">
+                            <span>ACTIVE</span>
+                            <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </div>
+
+                    <!-- Service 3 -->
+                    <div class="p-8 bg-carbon flex flex-col justify-between group">
+                        <div>
+                            <div class="font-mono text-xs text-zinc-600 mb-8">03 / APP</div>
+                            <h3 class="font-sans font-bold text-lg text-bone mb-3">App Development</h3>
+                            <p class="text-zinc-400 text-sm font-light leading-relaxed">Custom digital applications tailored precisely to unique enterprise workflows.</p>
+                        </div>
+                        <div class="mt-12 pt-4 border-t border-steel/50 flex items-center justify-between text-xs font-mono text-emerald-400">
+                            <span>ACTIVE</span>
+                            <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </div>
+
+                    <!-- Service 4 -->
+                    <div class="p-8 bg-carbon flex flex-col justify-between group">
+                        <div>
+                            <div class="font-mono text-xs text-zinc-600 mb-8">04 / QR</div>
+                            <h3 class="font-sans font-bold text-lg text-bone mb-3">QR-Based Systems</h3>
+                            <p class="text-zinc-400 text-sm font-light leading-relaxed">Smart physical-to-digital connections for modern businesses and menus.</p>
+                        </div>
+                        <div class="mt-12 pt-4 border-t border-steel/50 flex items-center justify-between text-xs font-mono text-emerald-400">
+                            <span>ACTIVE</span>
+                            <span class="group-hover:translate-x-1 transition-transform">→</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- START A PROJECT FORM SECTION -->
+        <section id="contact" class="py-28 bg-carbon relative">
+            <div class="max-w-3xl mx-auto px-6">
+                
+                <div class="mb-16">
+                    <span class="text-xs font-mono uppercase tracking-widest text-brass block mb-3">[ 03 // INQUIRY ]</span>
+                    <h2 class="font-serif text-4xl md:text-6xl text-bone tracking-tight mb-4">Start Your Project</h2>
+                    <p class="text-zinc-400 text-sm font-light">
+                        Submit your specifications. Technical scoping and timelines provided within 24 hours.
+                    </p>
+                </div>
+
+                <form id="projectForm" class="p-8 md:p-12 rounded-none bg-surface border border-steel space-y-6">
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">Full Name *</label>
+                            <input type="text" id="fullName" required class="w-full bg-carbon border border-steel rounded-none px-4 py-3.5 text-sm text-bone focus:outline-none focus:border-brass transition-colors" placeholder="Abebe Kebede">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">Business / Organization</label>
+                            <input type="text" id="businessName" class="w-full bg-carbon border border-steel rounded-none px-4 py-3.5 text-sm text-bone focus:outline-none focus:border-brass transition-colors" placeholder="ABC Enterprise">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">Phone Number *</label>
+                            <input type="tel" id="phone" required class="w-full bg-carbon border border-steel rounded-none px-4 py-3.5 text-sm text-bone focus:outline-none focus:border-brass transition-colors" placeholder="0912345678">
+                        </div>
+                        <div>
+                            <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">Email Address *</label>
+                            <input type="email" id="email" required class="w-full bg-carbon border border-steel rounded-none px-4 py-3.5 text-sm text-bone focus:outline-none focus:border-brass transition-colors" placeholder="abebe@example.com">
+                        </div>
+                    </div>
+
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-6">
+                        <div>
+                            <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">Select Service *</label>
+                            <select id="serviceSelect" required class="w-full bg-carbon border border-steel rounded-none px-4 py-3.5 text-sm text-zinc-300 focus:outline-none focus:border-brass transition-colors">
+                                <option value="" disabled selected>Choose capability</option>
+                                <option value="ai-solutions">AI-Powered Applications</option>
+                                <option value="web-development">Website Development</option>
+                                <option value="app-development">App Development</option>
+                                <option value="qr-systems">QR-Based Systems</option>
+                                <option value="other">Other Solution</option>
+                            </select>
+                        </div>
+                        <div>
+                            <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">Estimated Budget (ETB)</label>
+                            <select id="budgetRange" class="w-full bg-carbon border border-steel rounded-none px-4 py-3.5 text-sm text-zinc-300 focus:outline-none focus:border-brass transition-colors">
+                                <option value="" disabled selected>Select budget range</option>
+                                <option value="30k-50k">30,000 – 50,000 ETB</option>
+                                <option value="50k-100k">50,000 – 100,000 ETB</option>
+                                <option value="100k+">100,000+ ETB</option>
+                            </select>
+                        </div>
+                    </div>
+
+                    <div>
+                        <label class="block text-xs font-mono uppercase tracking-wider text-zinc-400 mb-2">Project Description *</label>
+                        <textarea id="projectDescription" required rows="4" class="w-full bg-carbon border border-steel rounded-none px-4 py-3.5 text-sm text-bone focus:outline-none focus:border-brass transition-colors resize-none" placeholder="Describe system requirements..."></textarea>
+                    </div>
+
+                    <button type="submit" class="w-full py-4 text-xs font-semibold uppercase tracking-widest text-carbon bg-bone rounded-none hover:bg-zinc-200 transition-all">
+                        Transmit Project Inquiry →
+                    </button>
+                </form>
+
+            </div>
+        </section>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="border-t border-steel py-12 bg-carbon">
+        <div class="max-w-7xl mx-auto px-6 flex flex-col md:flex-row items-center justify-between gap-6 text-xs font-mono text-zinc-500">
+            <p>© 2026 BIZLINK TECHNOLOGY. ALL RIGHTS RESERVED.</p>
+            <div class="flex items-center gap-8">
+                <a href="#" class="hover:text-bone transition-colors">TELEGRAM</a>
+                <a href="#" class="hover:text-bone transition-colors">WHATSAPP</a>
+                <a href="#" class="hover:text-bone transition-colors">EMAIL</a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>
