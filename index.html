@@ -1,6 +1,7 @@
-<!DOCTYPE html>
 <html lang="en" class="scroll-smooth dark">
 <head>
+    <script src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2"></script>
+
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Bizlink — Technology Built for Real-World Problems</title>
@@ -245,6 +246,41 @@
             </div>
         </div>
     </footer>
+<script>
+    const SUPABASE_URL = 'https://zuwdqfvvwhloziejzfuk.supabase.co';
+        const SUPABASE_KEY = 'Sb_publishable_JbRTTLV6sY9wJ3N_e7uEAw_oQY390kB';
+            const supabase = window.supabase.createClient(SUPABASE_URL, SUPABASE_KEY);
+
+                document.addEventListener('DOMContentLoaded', () => {
+                        const inquiryForm = document.querySelector('#inquiry-form');
+                                if (inquiryForm) {
+                                            inquiryForm.addEventListener('submit', async (e) => {
+                                                            e.preventDefault();
+                                                                            const formData = {
+                                                                                                full_name: document.querySelector('#fullName').value,
+                                                                                                                    business_name: document.querySelector('#businessName')?.value || '',
+                                                                                                                                        phone: document.querySelector('#phone').value,
+                                                                                                                                                            email: document.querySelector('#email').value,
+                                                                                                                                                                                project_description: document.querySelector('#projectDescription').value,
+                                                                                                                                                                                                    budget_range: document.querySelector('#budgetRange')?.value || '',
+                                                                                                                                                                                                                        preferred_contact: document.querySelector('#preferredContact')?.value || ''
+                                                                                                                                                                                                                                        };
+
+                                                                                                                                                                                                                                                        const { data, error } = await supabase
+                                                                                                                                                                                                                                                                            .from('inquiries')
+                                                                                                                                                                                                                                                                                                .insert([formData]);
+
+                                                                                                                                                                                                                                                                                                                if (error) {
+                                                                                                                                                                                                                                                                                                                                    console.error('Submission error:', error.message);
+                                                                                                                                                                                                                                                                                                                                                        alert('There was an error submitting your request. Please try again.');
+                                                                                                                                                                                                                                                                                                                                                                        } else {
+                                                                                                                                                                                                                                                                                                                                                                                            alert('Thank you! Your project inquiry has been successfully saved to the database.');
+                                                                                                                                                                                                                                                                                                                                                                                                                inquiryForm.reset();
+                                                                                                                                                                                                                                                                                                                                                                                                                                }
+                                                                                                                                                                                                                                                                                                                                                                                                                                            });
+                                                                                                                                                                                                                                                                                                                                                                                                                                                    }
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        });
+                                                                                                                                                                                                                                                                                                                                                                                                                                                        </script>
 
 </body>
 </html>
